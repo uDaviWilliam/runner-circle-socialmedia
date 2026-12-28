@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏃 Runner Circle
 
 **A rede social de quem corre — e o projeto do segundo curso de React da Alura.**
@@ -244,3 +245,6 @@ Ainda na aula 1, você vai instalar a extensão **React Developer Tools** ([Chro
 Com o projeto rodando, abra a aba **Components** e clique em um card do feed. Você vai ver as props do `PostCard` preenchidas — e vai entender esse projeto muito mais rápido do que lendo arquivo por arquivo.
 
 **Bons treinos. Bora codar. 🏃‍♀️💨**
+=======
+# runner-circle-socialmedia
+>>>>>>> 1e2498dd567238659edb681e4349fad2495d20a8
