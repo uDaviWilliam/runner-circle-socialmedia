@@ -11,7 +11,7 @@ function Sidebar({ ...rest }: SidebarProps) {
   return (
     <aside className={styles.sidebar} {...rest}>
       <Logo />
-      <Button>Publicar</Button>
+      <Button to="/postagem">Publicar</Button>
       <nav className={styles.nav}>
         <NavItem icon={<FileText size={24} />}>Feed</NavItem>
         <NavItem icon={<CircleUserRound size={24} />}>Perfil</NavItem>
